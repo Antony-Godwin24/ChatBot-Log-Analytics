@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Chatbot Analytics Dashboard</h1>
+        </header>
+
+        <div class="main-content">
+            <!-- Chat Interface -->
+            <div class="chat-section">
+                <h2>Chat with Bot</h2>
+                <div class="chat-container">
+                    <div id="chat-messages" class="chat-messages"></div>
+                    <div class="chat-input">
+                        <input type="text" id="user-input" placeholder="Type your message..." />
+                        <button onclick="sendMessage()">Send</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analytics Section -->
+            <div class="analytics-section">
+                <h2>Analytics</h2>
+                <div class="analytics-cards">
+                    <div class="card">
+                        <h3>Total Conversations</h3>
+                        <p id="total-conversations">0</p>
+                    </div>
+                    <div class="card">
+                        <h3>Error Rate</h3>
+                        <p id="error-rate">0%</p>
+                    </div>
+                    <div class="card">
+                        <h3>Avg Response Time</h3>
+                        <p id="avg-response-time">0ms</p>
+                    </div>
+                </div>
+
+                <div class="analytics-charts">
+                    <div class="chart-container">
+                        <h3>Common Queries</h3>
+                        <ul id="common-queries"></ul>
+                    </div>
+                    <div class="chart-container">
+                        <h3>Response Time Stats</h3>
+                        <div id="response-stats"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logs Section -->
+            <div class="logs-section">
+                <h2>Conversation Logs</h2>
+                <div class="filter-controls">
+                    <input type="date" id="start-date">
+                    <input type="date" id="end-date">
+                    <button onclick="filterLogs()">Filter</button>
+                    <button onclick="clearFilter()">Clear</button>
+                </div>
+                <div class="logs-container">
+                    <table id="logs-table">
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>User Query</th>
+                                <th>Bot Response</th>
+                                <th>Response Time</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="logs-body"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
