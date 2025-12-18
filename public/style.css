@@ -103,7 +103,9 @@ header p {
 }
 
 /* Section Styles */
-.chat-section, .analytics-section, .logs-section {
+.chat-section,
+.analytics-section,
+.logs-section {
     background: var(--surface-color);
     padding: var(--spacing-lg);
     border-radius: var(--radius-lg);
@@ -112,12 +114,16 @@ header p {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.chat-section:hover, .analytics-section:hover, .logs-section:hover {
+.chat-section:hover,
+.analytics-section:hover,
+.logs-section:hover {
     transform: translateY(-2px);
     box-shadow: var(--shadow-lg);
 }
 
-.chat-section h2, .analytics-section h2, .logs-section h2 {
+.chat-section h2,
+.analytics-section h2,
+.logs-section h2 {
     font-size: 1.5rem;
     font-weight: 600;
     color: var(--text-primary);
@@ -192,6 +198,7 @@ header p {
         opacity: 0;
         transform: translateY(10px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -241,7 +248,7 @@ header p {
     letter-spacing: 0.5px;
 }
 
-.gemini-badge {
+.cohere-badge {
     background: var(--accent-color);
     color: white;
 }
@@ -492,7 +499,8 @@ table {
     background: var(--surface-color);
 }
 
-th, td {
+th,
+td {
     padding: var(--spacing-md);
     text-align: left;
     border-bottom: 1px solid var(--border-color);
@@ -545,11 +553,12 @@ tr:last-child td {
     .main-content {
         grid-template-columns: 1fr;
     }
-    
-    .chat-section, .analytics-section {
+
+    .chat-section,
+    .analytics-section {
         grid-column: 1;
     }
-    
+
     .analytics-charts {
         grid-template-columns: 1fr;
     }
@@ -559,33 +568,33 @@ tr:last-child td {
     .container {
         padding: var(--spacing-sm);
     }
-    
+
     header {
         padding: var(--spacing-lg);
     }
-    
+
     header h1 {
         font-size: 2rem;
     }
-    
+
     .analytics-cards {
         grid-template-columns: 1fr;
     }
-    
+
     .chat-messages {
         height: 350px;
     }
-    
+
     .message {
         max-width: 90%;
     }
-    
+
     .filter-controls {
         flex-direction: column;
         align-items: stretch;
     }
-    
-    .filter-controls input, 
+
+    .filter-controls input,
     .filter-controls button {
         width: 100%;
     }
@@ -597,19 +606,19 @@ tr:last-child td {
         --spacing-md: 1rem;
         --spacing-sm: 0.75rem;
     }
-    
+
     header h1 {
         font-size: 1.75rem;
     }
-    
+
     .card p {
         font-size: 1.75rem;
     }
-    
+
     .chat-input {
         flex-direction: column;
     }
-    
+
     .chat-input button {
         width: 100%;
     }
@@ -617,9 +626,12 @@ tr:last-child td {
 
 /* Loading Animation */
 @keyframes pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         opacity: 1;
     }
+
     50% {
         opacity: 0.5;
     }
@@ -648,6 +660,7 @@ tr:last-child td {
         transform: translateX(100%);
         opacity: 0;
     }
+
     to {
         transform: translateX(0);
         opacity: 1;

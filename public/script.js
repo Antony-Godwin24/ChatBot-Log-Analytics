@@ -303,8 +303,8 @@ function addMessageToChat(message, sender, isError = false, source = 'mock') {
     
     // Format the message with source indicator
     const formattedMessage = message.replace(/\n/g, '<br>');
-    const sourceBadge = source === 'gemini' ? 
-        '<span class="source-badge gemini-badge">Gemini</span>' : 
+    const sourceBadge = source === 'cohere' ? 
+        '<span class="source-badge cohere-badge">Cohere</span>' : 
         '<span class="source-badge mock-badge">Mock</span>';
     
     messageDiv.innerHTML = `
